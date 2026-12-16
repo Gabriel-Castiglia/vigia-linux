@@ -1,0 +1,13 @@
+# Vigia for Linux -- line endings: every text file LF, also when the repository is checked out on Windows.
+# Copyright (C) 2026 Gabriel Castiglia. Licensed under the GNU GPL, version 2 only.
+# SPDX-License-Identifier: GPL-2.0-only
+* text=auto eol=lf
+
+# kept byte for byte as they came: the libraries of the page and the text of the license
+web/lib/** -text
+LICENSE -text
+
+*.png binary
+*.woff2 binary
+*.docx binary
+*.pdf binary

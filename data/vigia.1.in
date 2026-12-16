@@ -1,0 +1,106 @@
+.\" Vigia manual page.
+.\" Copyright (C) 2026 Gabriel Castiglia. Licensed under the GNU GPL, version 2 only.
+.\" SPDX-License-Identifier: GPL-2.0-only
+.TH VIGIA 1 "@DATE@" "Vigia @VERSION@" "User Commands"
+.SH NAME
+vigia \- write Markdown visually and see it as GitHub shows it
+.SH SYNOPSIS
+.B vigia
+[\fB\-\-profile\fR \fINAME\fR] [\fB\-\-data\fR \fIDIR\fR] [\fIFILE\fR|\fIFOLDER\fR...]
+.br
+.B vigia \-\-selftest\fR=\fILOG\fR
+.br
+.B vigia \-\-shot\fR=\fIFILE.png\fR
+[\fB\-\-window\fR=...] [\fB\-\-view\fR=...] [\fB\-\-lang\fR=...] [\fB\-\-theme\fR=...]
+[\fB\-\-accent\fR=\fINAME\fR] [\fB\-\-size\fR=\fIW\fBx\fIH\fR]
+.br
+.B vigia \-h\fR | \fB\-\-help\fR | \fB\-\-version
+.SH DESCRIPTION
+Vigia is a Markdown editor with three views: a visual editor with formatting buttons, the
+Markdown source with a live preview, and a read-only view rendered as GitHub renders it. It
+reloads a file at once when another program changes it, keeps the formatting of what was not
+edited when it saves, and exports a self-contained HTML page.
+Only one Vigia runs at a time: starting it again opens the files in the window already open
+(a dedicated instance, and a Vigia started with
+.BR \-\-data ,
+run on their own).
+.SH OPTIONS
+.TP
+.I FILE
+Open a Markdown file in a tab (in the Vigia already open, if any).
+.TP
+.I FOLDER
+Add a folder to the Files panel.
+.TP
+.BR \-\-profile " " \fINAME\fR
+Start a dedicated instance: a Vigia of its own, with its own window, settings, folders and
+tabs, separate from the main one.
+.TP
+.BR \-\-data " " \fIDIR\fR
+Keep the settings and the recovery drafts in
+.I DIR
+instead of the user's folders, to try Vigia with throw-away data; such a Vigia does not take
+over the user's running one.
+.TP
+.BR \-\-selftest = \fILOG
+Check the files, the texts, the editor page, the signatures and the updates with throw-away
+data, and write the result to
+.IR LOG ;
+it opens a window, so it needs a display (as
+.BR xvfb-run (1)).
+.TP
+.BR \-\-shot = \fIFILE.png
+Draw a window with the sample document into a picture and exit, without reading or writing
+the settings; with
+.BR \-\-window = main|about|theme|spell|layout|update ,
+.BR \-\-view = visual|source|preview ,
+.BR \-\-lang = en|es|ja ,
+.BR \-\-theme = system|light|dark ,
+.BR \-\-accent = \fINAME
+and
+.BR \-\-size = \fIW\fBx\fIH .
+.TP
+.BR \-h ", " \-\-help
+Print this help.
+.TP
+.B \-\-version
+Print the version.
+.SH EXIT STATUS
+0 when all went well, 1 on an error, 2 for an unknown option; with
+.BR \-\-selftest ,
+the number of failures.
+.SH ENVIRONMENT
+.TP
+.B WEBKIT_DISABLE_DMABUF_RENDERER=1
+Draws the editor page without DMA-BUF, for a window that stays blank on an old graphics
+driver.
+.SH FILES
+.TP
+.I ~/.config/vigia/settings.ini
+The preferences; deleting it while Vigia is closed resets them.
+.I settings.ini.bak
+keeps the previous save, read when the file itself is damaged.
+.TP
+.I ~/.local/state/vigia/recovery/
+The drafts of documents with unsaved changes, offered again after a Vigia that closed without
+saving.
+.TP
+.IR ~/.config/vigia/profiles/NAME/ ", " ~/.local/state/vigia/profiles/NAME/
+The settings and the drafts of the dedicated instance
+.IR NAME .
+.TP
+.IR /usr/share/vigia/ " (" /usr/local/share/vigia/ " after " "make install" )
+The editor page and the sample documents.
+.TP
+.IR /usr/libexec/vigia/install-update " (" /usr/local/libexec/vigia/install-update " after " "make install" )
+What pkexec runs as root to install an update: it copies the package into a new folder under
+.IR /var/cache " that only root can write, checks the release signature on that copy and that it"
+is the version offered, and installs the copy with apt-get.
+.TP
+.IR /usr/share/doc/vigia/ " (" /usr/local/share/doc/vigia/ " after " "make install" )
+The user guides (PDF, in English, Spanish and Japanese) and the licenses of the editor page's
+packages.
+.SH SEE ALSO
+.BR xvfb-run (1)
+.SH AUTHOR
+Gabriel Castiglia. Free software under the GNU General Public License, version 2 only.

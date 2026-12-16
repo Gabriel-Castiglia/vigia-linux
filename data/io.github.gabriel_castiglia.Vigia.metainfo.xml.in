@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vigia: the AppStream data shown by software centres.
+     Copyright (C) 2026 Gabriel Castiglia. SPDX-License-Identifier: CC0-1.0 -->
+<component type="desktop-application">
+  <id>io.github.gabriel_castiglia.Vigia</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-only</project_license>
+  <name>Vigía</name>
+  <summary>Write Markdown visually and see it as GitHub shows it</summary>
+  <summary xml:lang="es">Escribe Markdown en forma visual y míralo como lo muestra GitHub</summary>
+  <summary xml:lang="ja">Markdown を見たまま書き、GitHub と同じ表示で確認できます</summary>
+  <description>
+    <p>Vigía is a Markdown editor: format with buttons and Vigía writes the Markdown tags for you,
+    or edit the source with a live preview, and read the document exactly as GitHub renders it,
+    with alerts, Mermaid diagrams, math, footnotes and emoji.</p>
+    <p xml:lang="es">Vigía es un editor de Markdown: da formato con botones y Vigía escribe las etiquetas
+    por ti, o edita el código con vista previa en vivo, y lee el documento tal como lo muestra GitHub,
+    con alertas, diagramas Mermaid, fórmulas, notas al pie y emoji.</p>
+    <p xml:lang="ja">Vigía は Markdown エディターです。ボタンで書式を付けるとタグは Vigía が書きます。ソースを
+    ライブ プレビュー付きで編集することも、GitHub と同じ表示で読むこともできます。アラート、Mermaid の図、
+    数式、脚注、絵文字にも対応しています。</p>
+    <p>When another program changes the open file, Vigía shows the new text at once. Tabs, a Files
+    panel with favourites, an outline, search in the folders, spell check in several languages at
+    once, autosave, crash recovery and export to self-contained HTML. English, Spanish and Japanese.</p>
+    <p xml:lang="es">Cuando otro programa cambia el archivo abierto, Vigía muestra el texto nuevo al instante.
+    Pestañas, panel de archivos con favoritos, índice, búsqueda en las carpetas, ortografía en varios idiomas
+    a la vez, autoguardado, recuperación y exportación a HTML autocontenido. Inglés, español y japonés.</p>
+    <p xml:lang="ja">開いているファイルをほかのプログラムが変更すると、Vigía はすぐに新しい内容を表示します。タブ、
+    お気に入り付きのファイル パネル、目次、フォルダー内検索、複数言語の同時スペル チェック、自動保存、
+    復元、単一ファイルの HTML へのエクスポート。英語・スペイン語・日本語。</p>
+  </description>
+  <launchable type="desktop-id">io.github.gabriel_castiglia.Vigia.desktop</launchable>
+  <developer id="io.github.gabriel_castiglia">
+    <name>Gabriel Castiglia</name>
+  </developer>
+  <url type="homepage">https://github.com/Gabriel-Castiglia/vigia-linux</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The visual editor</caption>
+      <image>https://raw.githubusercontent.com/Gabriel-Castiglia/vigia-linux/main/docs/images/main_en.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The GitHub view in the dark theme</caption>
+      <image>https://raw.githubusercontent.com/Gabriel-Castiglia/vigia-linux/main/docs/images/preview_dark_en.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VERSION@" date="@DATE@">
+      <description>
+        <p>Ctrl+S asks while another program's change is being read, a network folder that stops answering no longer
+        freezes the window, and the English text says "license" everywhere.</p>
+      </description>
+    </release>
+    <release version="3.6.6" date="2026-12-16">
+      <description>
+        <p>The signature of an update now covers the program and the version besides the package, and Esc no
+        longer loses changes when a tab closes or a draft is offered.</p>
+      </description>
+    </release>
+    <release version="3.6.5" date="2026-12-16">
+      <description>
+        <p>Fixes: the menu of RECENT no longer acts on FAVORITES, a new file is created in the folder that was
+        clicked, and reopening the tabs at start is safe.</p>
+      </description>
+    </release>
+    <release version="3.6.4" date="2026-12-14">
+      <description>
+        <p>A new icon: a spyglass.</p>
+      </description>
+    </release>
+    <release version="3.6.3" date="2026-12-13">
+      <description>
+        <p>Deleting a file or a folder in the Files panel closes its tabs without saving and takes it
+        out of the favourites and the recent files. An update is installed from a copy that only root
+        can write, with the signature checked again on that copy, and only when it is the version
+        offered.</p>
+      </description>
+    </release>
+    <release version="3.6.2" date="2026-11-30">
+      <description>
+        <p>Documentation reviewed. Help, User manual also works after make install.</p>
+      </description>
+    </release>
+    <release version="3.6.1" date="2026-11-30">
+      <description>
+        <p>An exported HTML page with formulas no longer needs the network: KaTeX's stylesheet goes
+        into the page with its fonts.</p>
+      </description>
+    </release>
+    <release version="3.6.0" date="2026-11-30">
+      <description>
+        <p>The first version for Linux, based on the Windows version of the same number: GTK 4 and WebKitGTK on
+        Wayland and X11, a Debian package and user guides in English, Spanish and Japanese.</p>
+      </description>
+    </release>
+  </releases>
+</component>

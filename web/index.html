@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- Vigía: editor page.
+     Copyright (C) 2026 Gabriel Castiglia. Licensed under the GNU GPL, version 2 only.
+     Date: November 10, 2026
+     SPDX-License-Identifier: GPL-2.0-only -->
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Only what the page uses: its own scripts, styles and fonts (vigia-app), the document's pictures (vigia-doc, the
+     web, data:), inline styles (the editor, Mermaid and KaTeX set them). A <script> written in a document never runs. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src vigia-app://app; style-src vigia-app://app 'unsafe-inline'; font-src vigia-app://app data:; img-src vigia-app://app vigia-doc://doc https: http: data: blob:; media-src vigia-doc://doc https: http: data: blob:; base-uri vigia-app://app vigia-doc://doc; form-action 'none'; object-src 'none'">
+<base id="docbase" href="vigia-app://app/">
+<link rel="stylesheet" href="vigia-app://app/lib/toastui-editor.css">
+<link rel="stylesheet" href="vigia-app://app/lib/toastui-editor-dark.css">
+<link rel="stylesheet" href="vigia-app://app/lib/toastui-editor-plugin-code-syntax-highlight.css">
+<link rel="stylesheet" id="ghcss" href="vigia-app://app/lib/github-markdown-light.css">
+<link rel="stylesheet" id="hlcss" href="vigia-app://app/lib/hljs-light.css">
+<link rel="stylesheet" href="vigia-app://app/lib/katex.min.css">
+<link rel="stylesheet" href="vigia-app://app/app.css">
+</head>
+<body class="light">
+<div id="editorHost"></div>
+<div id="previewHost"><article id="preview" class="markdown-body"></article></div>
+<script src="vigia-app://app/lib/bundle.js"></script>
+<script src="vigia-app://app/app.js"></script>
+</body>
+</html>

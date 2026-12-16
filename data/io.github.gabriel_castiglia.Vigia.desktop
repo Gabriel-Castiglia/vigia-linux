@@ -1,0 +1,22 @@
+# Vigia -- the entry of the applications menu.
+# Copyright (C) 2026 Gabriel Castiglia. Licensed under the GNU GPL, version 2 only.
+# SPDX-License-Identifier: GPL-2.0-only
+[Desktop Entry]
+Type=Application
+Name=Vigía
+GenericName=Markdown Editor
+GenericName[es]=Editor de Markdown
+GenericName[ja]=Markdown エディター
+Comment=Write Markdown visually and see it as GitHub shows it
+Comment[es]=Escribe Markdown en forma visual y míralo como lo muestra GitHub
+Comment[ja]=Markdown を見たまま書き、GitHub と同じ表示で確認できます
+Exec=vigia %F
+Icon=io.github.gabriel_castiglia.Vigia
+Terminal=false
+Categories=Office;TextEditor;GTK;
+MimeType=text/markdown;text/x-markdown;
+Keywords=markdown;md;editor;github;preview;notes;wiki;
+Keywords[es]=markdown;md;editor;github;vista previa;notas;wiki;
+Keywords[ja]=markdown;md;エディター;github;プレビュー;メモ;wiki;
+StartupNotify=true
+StartupWMClass=io.github.gabriel_castiglia.Vigia

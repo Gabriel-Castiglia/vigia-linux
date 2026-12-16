@@ -1,0 +1,24 @@
+<!-- Vigia: the icon, a spyglass drawn for Vigia (2026).
+     Copyright (C) 2026 Gabriel Castiglia. Licensed under the GNU GPL, version 2 only.
+     SPDX-License-Identifier: GPL-2.0-only -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#3FA9E6"/>
+  <g transform="rotate(-35 512 512)" stroke="#111" stroke-width="22" stroke-linejoin="round">
+    <!-- eyepiece -->
+    <rect x="150" y="476" width="96" height="72" rx="14" fill="#111"/>
+    <!-- three tubes, each wider than the last -->
+    <rect x="236" y="462" width="196" height="100" rx="10" fill="#EEE8DA"/>
+    <rect x="432" y="442" width="196" height="140" rx="12" fill="#EEE8DA"/>
+    <rect x="628" y="420" width="190" height="184" rx="14" fill="#EEE8DA"/>
+    <!-- rings between the tubes -->
+    <rect x="412" y="450" width="40" height="124" rx="8" fill="#111"/>
+    <rect x="608" y="428" width="40" height="168" rx="8" fill="#111"/>
+    <!-- the rim and the lens -->
+    <rect x="806" y="402" width="58" height="220" rx="14" fill="#111"/>
+    <ellipse cx="868" cy="512" rx="34" ry="92" fill="#9FD4F3"/>
+  </g>
+  <!-- glint on the lens -->
+  <g transform="rotate(-35 512 512)" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round">
+    <path d="M872 452 Q 884 480 882 506"/>
+  </g>
+</svg>
